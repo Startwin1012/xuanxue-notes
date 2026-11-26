@@ -1,0 +1,3 @@
+lunar_python==1.4.9
+pyswisseph==2.10.3.2
+sxtwl==2.0.7
