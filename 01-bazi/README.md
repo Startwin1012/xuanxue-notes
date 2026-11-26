@@ -65,11 +65,11 @@ sources:
 python3 04-tools/check_true_solar_time.py --date 1999-10-12 --time 12:10 --lon 111.66 --lat 40.83 --offset 8
 # 期望输出：真太阳时 11:49:58，时辰 午
 
-# 2. 四柱（依赖 lunar_python）
-python3 04-tools/check_sizhu.py --date 1999-10-12 --time 11:49 --fixed-timezone
+# 2. 四柱（依赖 lunar_python，时间填第 1 步得到的真太阳时）
+python3 04-tools/check_sizhu.py --date 1999-10-12 --time 11:49
 # 期望输出：己卯 甲戌 丁酉 丙午
 
-# 3. 流月切换点（冬至前 己亥 / 冬至后 庚子，以节气定）
+# 3. 流月切换点（以节气定：11/7 立冬起己亥，12/7 大雪起庚子）
 python3 04-tools/check_sizhu.py --month-boundaries 2026-11 2026-12
 ```
 
