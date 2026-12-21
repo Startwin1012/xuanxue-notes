@@ -164,6 +164,7 @@ sources:
 | 2036 | 丙辰 | 02-04 14:19 | 01-28 | 12-21 15:12 | 丁丑 | 流年入命宫，廉贞忌 → 仆役：对外合作 |
 
 > 紫微「换流年」按 iztro 默认**农历正月初一**（不是立春，也不是 1 月 1 日）；表内正月初一日期由 lunar_python 农历换算，**属推算值**——看 2028 年 1–2 月的具体日子请用 `06-tools/forecast_100y.mjs` 重跑或直接查 2028 年历。八字一律以**立春时刻**换年（表内为北京时间，lunar_python 输出）。
+> **大限列**：大限按虚岁 / 日历年记（虚岁 N ↔ 日历年 1999+N−1，如 33–42 丁丑 = 2031–2040），**不挂正月初一**；表里「该年大限」= 该日历年所在的大限。2031 年这一行出现「丁丑」，是 2031 年起（虚岁 33）换大限，不是 01-23 当天换。
 
 ### 3b. 2027–2036 年每年 8 个节气时刻（立春 / 立夏 / 立秋 / 立冬 × 春分 / 夏至 / 秋分 / 冬至）
 
@@ -249,7 +250,7 @@ sources:
 
 ## 附录 A：数据与生成方式
 
-- `07-forecast/data/ziwei_monthly_2027.json`：16 段（含跨年），`scopeNote` 写明「紫微·斗君（农历每月初一，iztro monthly）」。
+- `07-forecast/data/ziwei_monthly_2027.json`：14 段（首段 2026-12-09 起跨年），`scopeNote` 写明「紫微·斗君（农历每月初一，iztro monthly）」。（`appendix_data.json` 的 `ziwei_monthly_2026_2028` 才是 16 段，多含 2026-11 与 2028-01。）
 - `07-forecast/data/ziwei_key_days_2027.json`：36 个 `highRiskDays`（丁干日）、3 个 `tripleDays`、182 个 `broadDays`、6 段 `monthlyHitSegments`。
 - `07-forecast/data/solar_terms_2027.json`：2027 年 12 节（`name/datetime/date/time/entersMonthPillar`）。
 - `07-forecast/data/bazi_monthly_2027.json`：2027 年 12 个八字流月（`startTerm/startDate/endDate/ganzhi/tenGodOfStem/branchTenGod/relationToNatal`）。

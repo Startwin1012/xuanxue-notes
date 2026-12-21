@@ -124,7 +124,7 @@ lunar_python 给出起运日 2000-12-02。`qiyun` 里 sect1/sect2 两套都给�
 顺排（备查）起运 = 至下一节立冬 26 天 17 时 → 8 年 10 月 20 天（sect1）/ 25 天 17 时（sect2）。
 
 每步字段：`stem, branch, ganzhi, tenGod, branchTenGod[], startYear, endYear, startAge, endAge,
-relationToOrganicChart[]`。大运取 14 步（到 2129），覆盖 2126。
+relationToOrganicChart[]`。大运向 lunar_python 取 14 步（覆盖到 2129，保证 2126 年前都有大运）；其中 1 步无干支（出生至起运前的「小运」占位）被跳过，实际写出 **13 步**（癸酉 2000 → 辛酉 2120–2129）。
 
 ### solar_terms_2027.json / bazi_monthly_2027.json
 
