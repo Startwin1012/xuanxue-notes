@@ -1,0 +1,272 @@
+[
+ {
+  "range": [
+   23,
+   32
+  ],
+  "stepIndex": 0,
+  "heavenStem": "丙",
+  "stem": "丙",
+  "branch": "寅",
+  "palaceIndex": 0,
+  "palaceName": "夫妻",
+  "palaceBranch": "寅",
+  "palaceLabel": "夫妻(寅)",
+  "mutagen": {
+   "禄": "天同",
+   "权": "天机",
+   "科": "文昌",
+   "忌": "廉贞"
+  },
+  "luoPalace": "财帛(子)",
+  "quanPalace": "命宫(辰)",
+  "kePalace": "命宫(辰)",
+  "jiPalace": "仆役(酉)",
+  "startYear": 2021,
+  "endYear": 2030,
+  "note": "iztro 大限按虚岁（palace.decadal.range）切换，虚岁 N ↔ 日历年 1999+N-1；大限四化取 horoscope(startYear).decadal.mutagen"
+ },
+ {
+  "range": [
+   33,
+   42
+  ],
+  "stepIndex": 11,
+  "heavenStem": "丁",
+  "stem": "丁",
+  "branch": "丑",
+  "palaceIndex": 11,
+  "palaceName": "子女",
+  "palaceBranch": "丑",
+  "palaceLabel": "子女(丑)",
+  "mutagen": {
+   "禄": "太阴",
+   "权": "天同",
+   "科": "天机",
+   "忌": "巨门"
+  },
+  "luoPalace": "财帛(子)",
+  "quanPalace": "财帛(子)",
+  "kePalace": "命宫(辰)",
+  "jiPalace": "夫妻(寅)",
+  "startYear": 2031,
+  "endYear": 2040,
+  "note": "iztro 大限按虚岁（palace.decadal.range）切换，虚岁 N ↔ 日历年 1999+N-1；大限四化取 horoscope(startYear).decadal.mutagen"
+ },
+ {
+  "range": [
+   43,
+   52
+  ],
+  "stepIndex": 10,
+  "heavenStem": "丙",
+  "stem": "丙",
+  "branch": "子",
+  "palaceIndex": 10,
+  "palaceName": "财帛",
+  "palaceBranch": "子",
+  "palaceLabel": "财帛(子)",
+  "mutagen": {
+   "禄": "天同",
+   "权": "天机",
+   "科": "文昌",
+   "忌": "廉贞"
+  },
+  "luoPalace": "财帛(子)",
+  "quanPalace": "命宫(辰)",
+  "kePalace": "命宫(辰)",
+  "jiPalace": "仆役(酉)",
+  "startYear": 2041,
+  "endYear": 2050,
+  "note": "iztro 大限按虚岁（palace.decadal.range）切换，虚岁 N ↔ 日历年 1999+N-1；大限四化取 horoscope(startYear).decadal.mutagen"
+ },
+ {
+  "range": [
+   53,
+   62
+  ],
+  "stepIndex": 9,
+  "heavenStem": "乙",
+  "stem": "乙",
+  "branch": "亥",
+  "palaceIndex": 9,
+  "palaceName": "疾厄",
+  "palaceBranch": "亥",
+  "palaceLabel": "疾厄(亥)",
+  "mutagen": {
+   "禄": "天机",
+   "权": "天梁",
+   "科": "紫微",
+   "忌": "太阴"
+  },
+  "luoPalace": "命宫(辰)",
+  "quanPalace": "命宫(辰)",
+  "kePalace": "父母(巳)",
+  "jiPalace": "财帛(子)",
+  "startYear": 2051,
+  "endYear": 2060,
+  "note": "iztro 大限按虚岁（palace.decadal.range）切换，虚岁 N ↔ 日历年 1999+N-1；大限四化取 horoscope(startYear).decadal.mutagen"
+ },
+ {
+  "range": [
+   63,
+   72
+  ],
+  "stepIndex": 8,
+  "heavenStem": "甲",
+  "stem": "甲",
+  "branch": "戌",
+  "palaceIndex": 8,
+  "palaceName": "迁移",
+  "palaceBranch": "戌",
+  "palaceLabel": "迁移(戌)",
+  "mutagen": {
+   "禄": "廉贞",
+   "权": "破军",
+   "科": "武曲",
+   "忌": "太阳"
+  },
+  "luoPalace": "仆役(酉)",
+  "quanPalace": "仆役(酉)",
+  "kePalace": "子女(丑)",
+  "jiPalace": "夫妻(寅)",
+  "startYear": 2061,
+  "endYear": 2070,
+  "note": "iztro 大限按虚岁（palace.decadal.range）切换，虚岁 N ↔ 日历年 1999+N-1；大限四化取 horoscope(startYear).decadal.mutagen"
+ },
+ {
+  "range": [
+   73,
+   82
+  ],
+  "stepIndex": 7,
+  "heavenStem": "癸",
+  "stem": "癸",
+  "branch": "酉",
+  "palaceIndex": 7,
+  "palaceName": "仆役",
+  "palaceBranch": "酉",
+  "palaceLabel": "仆役(酉)",
+  "mutagen": {
+   "禄": "破军",
+   "权": "巨门",
+   "科": "太阴",
+   "忌": "贪狼"
+  },
+  "luoPalace": "仆役(酉)",
+  "quanPalace": "夫妻(寅)",
+  "kePalace": "财帛(子)",
+  "jiPalace": "子女(丑)",
+  "startYear": 2071,
+  "endYear": 2080,
+  "note": "iztro 大限按虚岁（palace.decadal.range）切换，虚岁 N ↔ 日历年 1999+N-1；大限四化取 horoscope(startYear).decadal.mutagen"
+ },
+ {
+  "range": [
+   83,
+   92
+  ],
+  "stepIndex": 6,
+  "heavenStem": "壬",
+  "stem": "壬",
+  "branch": "申",
+  "palaceIndex": 6,
+  "palaceName": "官禄",
+  "palaceBranch": "申",
+  "palaceLabel": "官禄(申)",
+  "mutagen": {
+   "禄": "天梁",
+   "权": "紫微",
+   "科": "左辅",
+   "忌": "武曲"
+  },
+  "luoPalace": "命宫(辰)",
+  "quanPalace": "父母(巳)",
+  "kePalace": "财帛(子)",
+  "jiPalace": "子女(丑)",
+  "startYear": 2081,
+  "endYear": 2090,
+  "note": "iztro 大限按虚岁（palace.decadal.range）切换，虚岁 N ↔ 日历年 1999+N-1；大限四化取 horoscope(startYear).decadal.mutagen"
+ },
+ {
+  "range": [
+   93,
+   102
+  ],
+  "stepIndex": 5,
+  "heavenStem": "辛",
+  "stem": "辛",
+  "branch": "未",
+  "palaceIndex": 5,
+  "palaceName": "田宅",
+  "palaceBranch": "未",
+  "palaceLabel": "田宅(未)",
+  "mutagen": {
+   "禄": "巨门",
+   "权": "太阳",
+   "科": "文曲",
+   "忌": "文昌"
+  },
+  "luoPalace": "夫妻(寅)",
+  "quanPalace": "夫妻(寅)",
+  "kePalace": "迁移(戌)",
+  "jiPalace": "命宫(辰)",
+  "startYear": 2091,
+  "endYear": 2100,
+  "note": "iztro 大限按虚岁（palace.decadal.range）切换，虚岁 N ↔ 日历年 1999+N-1；大限四化取 horoscope(startYear).decadal.mutagen"
+ },
+ {
+  "range": [
+   103,
+   112
+  ],
+  "stepIndex": 4,
+  "heavenStem": "庚",
+  "stem": "庚",
+  "branch": "午",
+  "palaceIndex": 4,
+  "palaceName": "福德",
+  "palaceBranch": "午",
+  "palaceLabel": "福德(午)",
+  "mutagen": {
+   "禄": "太阳",
+   "权": "武曲",
+   "科": "太阴",
+   "忌": "天同"
+  },
+  "luoPalace": "夫妻(寅)",
+  "quanPalace": "子女(丑)",
+  "kePalace": "财帛(子)",
+  "jiPalace": "财帛(子)",
+  "startYear": 2101,
+  "endYear": 2110,
+  "note": "iztro 大限按虚岁（palace.decadal.range）切换，虚岁 N ↔ 日历年 1999+N-1；大限四化取 horoscope(startYear).decadal.mutagen"
+ },
+ {
+  "range": [
+   113,
+   122
+  ],
+  "stepIndex": 3,
+  "heavenStem": "己",
+  "stem": "己",
+  "branch": "巳",
+  "palaceIndex": 3,
+  "palaceName": "父母",
+  "palaceBranch": "巳",
+  "palaceLabel": "父母(巳)",
+  "mutagen": {
+   "禄": "武曲",
+   "权": "贪狼",
+   "科": "天梁",
+   "忌": "文曲"
+  },
+  "luoPalace": "子女(丑)",
+  "quanPalace": "子女(丑)",
+  "kePalace": "命宫(辰)",
+  "jiPalace": "迁移(戌)",
+  "startYear": 2111,
+  "endYear": 2120,
+  "note": "iztro 大限按虚岁（palace.decadal.range）切换，虚岁 N ↔ 日历年 1999+N-1；大限四化取 horoscope(startYear).decadal.mutagen"
+ }
+]

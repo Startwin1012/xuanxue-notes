@@ -1,0 +1,540 @@
+{
+ "direction": "逆排（阴年男命: 年干己 = 阴干 → 阴男逆排）",
+ "method": "经典口诀「阳男阴女顺排、阴男阳女逆排」: 己卯年获年干己为阴干 → 男命逆排，从月柱甲戌逆数得 癸酉、壬申、辛未、庚午、己巳…；lunar_python getYun(1) 实测一致。起运: 出生 − 前一节（寒露 1999-10-09 01:48:21）= 3天10时 → 3天=1年、1天=4月、1时辰=10天 → 1年1月20天 起运（≈2000-12-02）。⚠ 任务书原写「阳年男命顺排 乙亥、丙子…」把年干己误当阳干；顺排列另存 alternateForwardOrder 备查。",
+ "birth": "1999-10-12 11:49:58 真太阳时 己卯 甲戌 丁酉 丙午（乾造，日主丁火）",
+ "prevJie": {
+  "name": "寒露",
+  "datetime": "1999-10-09 01:48:21"
+ },
+ "nextJie": {
+  "name": "立冬",
+  "datetime": "1999-11-08 04:57:51"
+ },
+ "daysFromPrevJie": 3.4171,
+ "qiyun": {
+  "years": 1,
+  "months": 1,
+  "days": 20,
+  "text": "出生后 1年1月20天 起运（按 3天=1年 折算，逆排取前一节）",
+  "lunar_python_getYun_sect1": {
+   "years": 1,
+   "months": 1,
+   "days": 20,
+   "hours": 0,
+   "startSolar": "2000-12-02 11:49:00"
+  },
+  "lunar_python_getYun_sect2": {
+   "years": 1,
+   "months": 1,
+   "days": 20,
+   "hours": 2,
+   "startSolar": "2000-12-02 13:49:00"
+  }
+ },
+ "steps": [
+  {
+   "stem": "癸",
+   "branch": "酉",
+   "ganzhi": "癸酉",
+   "tenGod": "七杀",
+   "branchTenGod": [
+    "偏财"
+   ],
+   "startYear": 2000,
+   "endYear": 2009,
+   "startAge": 2,
+   "endAge": 11,
+   "relationToOrganicChart": [
+    "年柱卯酉冲",
+    "月柱酉戌害",
+    "日柱酉酉自刑",
+    "日柱干丁癸冲"
+   ]
+  },
+  {
+   "stem": "壬",
+   "branch": "申",
+   "ganzhi": "壬申",
+   "tenGod": "正官",
+   "branchTenGod": [
+    "正财",
+    "正官",
+    "伤官"
+   ],
+   "startYear": 2010,
+   "endYear": 2019,
+   "startAge": 12,
+   "endAge": 21,
+   "relationToOrganicChart": [
+    "日柱干丁壬合化木",
+    "时柱干丙壬冲"
+   ]
+  },
+  {
+   "stem": "辛",
+   "branch": "未",
+   "ganzhi": "辛未",
+   "tenGod": "偏财",
+   "branchTenGod": [
+    "食神",
+    "比肩",
+    "偏印"
+   ],
+   "startYear": 2020,
+   "endYear": 2029,
+   "startAge": 22,
+   "endAge": 31,
+   "relationToOrganicChart": [
+    "年柱卯未半合木",
+    "月柱戌未刑",
+    "时柱午未合化土",
+    "时柱干丙辛合化水"
+   ]
+  },
+  {
+   "stem": "庚",
+   "branch": "午",
+   "ganzhi": "庚午",
+   "tenGod": "正财",
+   "branchTenGod": [
+    "比肩",
+    "食神"
+   ],
+   "startYear": 2030,
+   "endYear": 2039,
+   "startAge": 32,
+   "endAge": 41,
+   "relationToOrganicChart": [
+    "月柱午戌半合火",
+    "月柱干甲庚冲",
+    "时柱午午自刑"
+   ]
+  },
+  {
+   "stem": "己",
+   "branch": "巳",
+   "ganzhi": "己巳",
+   "tenGod": "食神",
+   "branchTenGod": [
+    "劫财",
+    "正财",
+    "伤官"
+   ],
+   "startYear": 2040,
+   "endYear": 2049,
+   "startAge": 42,
+   "endAge": 51,
+   "relationToOrganicChart": [
+    "月柱干甲己合化土",
+    "日柱巳酉半合金"
+   ]
+  },
+  {
+   "stem": "戊",
+   "branch": "辰",
+   "ganzhi": "戊辰",
+   "tenGod": "伤官",
+   "branchTenGod": [
+    "伤官",
+    "偏印",
+    "七杀"
+   ],
+   "startYear": 2050,
+   "endYear": 2059,
+   "startAge": 52,
+   "endAge": 61,
+   "relationToOrganicChart": [
+    "年柱卯辰害",
+    "月柱辰戌冲",
+    "日柱辰酉合化金"
+   ]
+  },
+  {
+   "stem": "丁",
+   "branch": "卯",
+   "ganzhi": "丁卯",
+   "tenGod": "比肩",
+   "branchTenGod": [
+    "偏印"
+   ],
+   "startYear": 2060,
+   "endYear": 2069,
+   "startAge": 62,
+   "endAge": 71,
+   "relationToOrganicChart": [
+    "月柱卯戌合化火",
+    "日柱卯酉冲"
+   ]
+  },
+  {
+   "stem": "丙",
+   "branch": "寅",
+   "ganzhi": "丙寅",
+   "tenGod": "劫财",
+   "branchTenGod": [
+    "正印",
+    "劫财",
+    "伤官"
+   ],
+   "startYear": 2070,
+   "endYear": 2079,
+   "startAge": 72,
+   "endAge": 81,
+   "relationToOrganicChart": [
+    "时柱寅午半合火"
+   ]
+  },
+  {
+   "stem": "乙",
+   "branch": "丑",
+   "ganzhi": "乙丑",
+   "tenGod": "偏印",
+   "branchTenGod": [
+    "食神",
+    "七杀",
+    "偏财"
+   ],
+   "startYear": 2080,
+   "endYear": 2089,
+   "startAge": 82,
+   "endAge": 91,
+   "relationToOrganicChart": [
+    "月柱丑戌刑",
+    "日柱酉丑半合金",
+    "时柱丑午害"
+   ]
+  },
+  {
+   "stem": "甲",
+   "branch": "子",
+   "ganzhi": "甲子",
+   "tenGod": "正印",
+   "branchTenGod": [
+    "七杀"
+   ],
+   "startYear": 2090,
+   "endYear": 2099,
+   "startAge": 92,
+   "endAge": 101,
+   "relationToOrganicChart": [
+    "年柱子卯刑",
+    "年柱干甲己合化土",
+    "时柱子午冲"
+   ]
+  },
+  {
+   "stem": "癸",
+   "branch": "亥",
+   "ganzhi": "癸亥",
+   "tenGod": "七杀",
+   "branchTenGod": [
+    "正官",
+    "正印"
+   ],
+   "startYear": 2100,
+   "endYear": 2109,
+   "startAge": 102,
+   "endAge": 111,
+   "relationToOrganicChart": [
+    "年柱亥卯半合木",
+    "日柱干丁癸冲"
+   ]
+  },
+  {
+   "stem": "壬",
+   "branch": "戌",
+   "ganzhi": "壬戌",
+   "tenGod": "正官",
+   "branchTenGod": [
+    "伤官",
+    "偏财",
+    "比肩"
+   ],
+   "startYear": 2110,
+   "endYear": 2119,
+   "startAge": 112,
+   "endAge": 121,
+   "relationToOrganicChart": [
+    "年柱卯戌合化火",
+    "日柱酉戌害",
+    "日柱干丁壬合化木",
+    "时柱午戌半合火",
+    "时柱干丙壬冲"
+   ]
+  },
+  {
+   "stem": "辛",
+   "branch": "酉",
+   "ganzhi": "辛酉",
+   "tenGod": "偏财",
+   "branchTenGod": [
+    "偏财"
+   ],
+   "startYear": 2120,
+   "endYear": 2129,
+   "startAge": 122,
+   "endAge": 131,
+   "relationToOrganicChart": [
+    "年柱卯酉冲",
+    "月柱酉戌害",
+    "日柱酉酉自刑",
+    "时柱干丙辛合化水"
+   ]
+  }
+ ],
+ "alternateForwardOrder": {
+  "note": "任务书所写「顺排」口径（lunar_python getYun(0,1)）: 乙亥、丙子… 仅备查，不作主口径",
+  "qiyun": {
+   "years": 8,
+   "months": 10,
+   "days": 20,
+   "startSolar": "2008-09-01 11:49:00"
+  },
+  "steps": [
+   {
+    "stem": "乙",
+    "branch": "亥",
+    "ganzhi": "乙亥",
+    "tenGod": "偏印",
+    "branchTenGod": [
+     "正官",
+     "正印"
+    ],
+    "startYear": 2008,
+    "endYear": 2017,
+    "startAge": 10,
+    "endAge": 19,
+    "relationToOrganicChart": [
+     "年柱亥卯半合木"
+    ]
+   },
+   {
+    "stem": "丙",
+    "branch": "子",
+    "ganzhi": "丙子",
+    "tenGod": "劫财",
+    "branchTenGod": [
+     "七杀"
+    ],
+    "startYear": 2018,
+    "endYear": 2027,
+    "startAge": 20,
+    "endAge": 29,
+    "relationToOrganicChart": [
+     "年柱子卯刑",
+     "时柱子午冲"
+    ]
+   },
+   {
+    "stem": "丁",
+    "branch": "丑",
+    "ganzhi": "丁丑",
+    "tenGod": "比肩",
+    "branchTenGod": [
+     "食神",
+     "七杀",
+     "偏财"
+    ],
+    "startYear": 2028,
+    "endYear": 2037,
+    "startAge": 30,
+    "endAge": 39,
+    "relationToOrganicChart": [
+     "月柱丑戌刑",
+     "日柱酉丑半合金",
+     "时柱丑午害"
+    ]
+   },
+   {
+    "stem": "戊",
+    "branch": "寅",
+    "ganzhi": "戊寅",
+    "tenGod": "伤官",
+    "branchTenGod": [
+     "正印",
+     "劫财",
+     "伤官"
+    ],
+    "startYear": 2038,
+    "endYear": 2047,
+    "startAge": 40,
+    "endAge": 49,
+    "relationToOrganicChart": [
+     "时柱寅午半合火"
+    ]
+   },
+   {
+    "stem": "己",
+    "branch": "卯",
+    "ganzhi": "己卯",
+    "tenGod": "食神",
+    "branchTenGod": [
+     "偏印"
+    ],
+    "startYear": 2048,
+    "endYear": 2057,
+    "startAge": 50,
+    "endAge": 59,
+    "relationToOrganicChart": [
+     "月柱卯戌合化火",
+     "月柱干甲己合化土",
+     "日柱卯酉冲"
+    ]
+   },
+   {
+    "stem": "庚",
+    "branch": "辰",
+    "ganzhi": "庚辰",
+    "tenGod": "正财",
+    "branchTenGod": [
+     "伤官",
+     "偏印",
+     "七杀"
+    ],
+    "startYear": 2058,
+    "endYear": 2067,
+    "startAge": 60,
+    "endAge": 69,
+    "relationToOrganicChart": [
+     "年柱卯辰害",
+     "月柱辰戌冲",
+     "月柱干甲庚冲",
+     "日柱辰酉合化金"
+    ]
+   },
+   {
+    "stem": "辛",
+    "branch": "巳",
+    "ganzhi": "辛巳",
+    "tenGod": "偏财",
+    "branchTenGod": [
+     "劫财",
+     "正财",
+     "伤官"
+    ],
+    "startYear": 2068,
+    "endYear": 2077,
+    "startAge": 70,
+    "endAge": 79,
+    "relationToOrganicChart": [
+     "日柱巳酉半合金",
+     "时柱干丙辛合化水"
+    ]
+   },
+   {
+    "stem": "壬",
+    "branch": "午",
+    "ganzhi": "壬午",
+    "tenGod": "正官",
+    "branchTenGod": [
+     "比肩",
+     "食神"
+    ],
+    "startYear": 2078,
+    "endYear": 2087,
+    "startAge": 80,
+    "endAge": 89,
+    "relationToOrganicChart": [
+     "月柱午戌半合火",
+     "日柱干丁壬合化木",
+     "时柱午午自刑",
+     "时柱干丙壬冲"
+    ]
+   },
+   {
+    "stem": "癸",
+    "branch": "未",
+    "ganzhi": "癸未",
+    "tenGod": "七杀",
+    "branchTenGod": [
+     "食神",
+     "比肩",
+     "偏印"
+    ],
+    "startYear": 2088,
+    "endYear": 2097,
+    "startAge": 90,
+    "endAge": 99,
+    "relationToOrganicChart": [
+     "年柱卯未半合木",
+     "月柱戌未刑",
+     "日柱干丁癸冲",
+     "时柱午未合化土"
+    ]
+   },
+   {
+    "stem": "甲",
+    "branch": "申",
+    "ganzhi": "甲申",
+    "tenGod": "正印",
+    "branchTenGod": [
+     "正财",
+     "正官",
+     "伤官"
+    ],
+    "startYear": 2098,
+    "endYear": 2107,
+    "startAge": 100,
+    "endAge": 109,
+    "relationToOrganicChart": [
+     "年柱干甲己合化土"
+    ]
+   },
+   {
+    "stem": "乙",
+    "branch": "酉",
+    "ganzhi": "乙酉",
+    "tenGod": "偏印",
+    "branchTenGod": [
+     "偏财"
+    ],
+    "startYear": 2108,
+    "endYear": 2117,
+    "startAge": 110,
+    "endAge": 119,
+    "relationToOrganicChart": [
+     "年柱卯酉冲",
+     "月柱酉戌害",
+     "日柱酉酉自刑"
+    ]
+   },
+   {
+    "stem": "丙",
+    "branch": "戌",
+    "ganzhi": "丙戌",
+    "tenGod": "劫财",
+    "branchTenGod": [
+     "伤官",
+     "偏财",
+     "比肩"
+    ],
+    "startYear": 2118,
+    "endYear": 2127,
+    "startAge": 120,
+    "endAge": 129,
+    "relationToOrganicChart": [
+     "年柱卯戌合化火",
+     "日柱酉戌害",
+     "时柱午戌半合火"
+    ]
+   },
+   {
+    "stem": "丁",
+    "branch": "亥",
+    "ganzhi": "丁亥",
+    "tenGod": "比肩",
+    "branchTenGod": [
+     "正官",
+     "正印"
+    ],
+    "startYear": 2128,
+    "endYear": 2137,
+    "startAge": 130,
+    "endAge": 139,
+    "relationToOrganicChart": [
+     "年柱亥卯半合木"
+    ]
+   }
+  ]
+ }
+}

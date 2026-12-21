@@ -12,8 +12,12 @@
 | `02-ziwei/` | 紫微斗数：排盘校核、本命结构、大限流年框架 |
 | `03-cross-method/` | 跨术数合参：三套口径（天纪 / 三合派 / 飞星四化）、分流点、证据分级 |
 | `04-tools/` | 可复现的校验脚本（真太阳时、四柱、流月切换点） |
-| `05-archive/` | 逐次事件复盘（时间点 → 命盘证据 → 事后验证） |
-| `90-glossary/` | 术语表 |
+| `05-archive/` | 逐次事件复盘（时间点 → 命盘证据 → 事后验证）；含 2026-12-21 起点与剩余窗口 |
+| `06-human-xuanxue/` | 人类玄学全景：中国 / 国外 / 现代科技玄学 / 实证检视 / 时间线（7 篇） |
+| `06-tools/` | 百年推算生成引擎：iztro（紫微）+ lunar_python（八字）→ `07-forecast/data/` |
+| `07-forecast/` | 个人百年推算 2027–2126：大限 / 大运 / 百年主表 / 2027 逐月 / 规避方案 / 关键日 |
+| `08-world-fortune/` | 世界百年推算（三元九运等，传统术数民俗文本视角，非政治预言） |
+| `90-glossary/` | 术语表（含人类玄学通用术语、现代检验术语） |
 
 ## 工具链
 
@@ -32,7 +36,13 @@
 |---|---|
 | 复核出生时间对不对 | `01-bazi/README.md` §三 + `04-tools/` |
 | 看未来几年大概走向 | `01-bazi/README.md` §四 + `02-ziwei/README.md` §四 |
-| 查 2026 年 12 月的具体日子 | `05-archive/2026-12-window.md` |
+| 看 2027–2126 百年推算总纲 | `07-forecast/README.md`（§一 大限 → §二 大运 → §三 百年主表 → §四 2027 逐月） |
+| 遇到「忌 / 高危」怎么做 | `07-forecast/avoidance-playbook.md`（8 类清单，不花钱化解） |
+| 查 2027 哪几个月 / 哪几天要留意 | `07-forecast/key-dates.md` |
+| 查 2026 年 12 月剩余的日子（从今天到年底） | `05-archive/2026-12-21-起点与剩余窗口.md` + `05-archive/2026-12-window.md` |
+| 了解人类有哪些玄学 / 占星到底准不准 | `06-human-xuanxue/README.md` → `survey.md`、`science-check.md` |
+| 看世界层面的百年（三元九运等） | `08-world-fortune/README.md` |
+| 数据怎么来的 / 自己重跑 | `06-tools/README.md` + `07-forecast/README.md` §六 |
 | 为什么同一月份有三种干支说法 | `03-cross-method/README.md` §二 |
 | 不识某个术语 | `90-glossary/README.md` |
 

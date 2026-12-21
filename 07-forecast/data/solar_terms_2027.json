@@ -1,0 +1,126 @@
+{
+ "year": 2027,
+ "note": "八字流月以十二「节」换月（非中气）：data 中 2027 年 12 月依次为 辛丑→壬寅→癸卯→甲辰→乙巳→丙午→丁未→戊申→己酉→庚戌→辛亥→壬子",
+ "terms": [
+  {
+   "name": "小寒",
+   "datetime": "2027-01-05 22:09:58",
+   "date": "2027-01-05",
+   "time": "22:09:58",
+   "timezone": "Asia/Shanghai (UTC+8, 北京时间)",
+   "entersMonthPillar": "辛丑",
+   "prevMonthPillar": "庚子",
+   "entersYearPillar": "丙午"
+  },
+  {
+   "name": "立春",
+   "datetime": "2027-02-04 09:46:18",
+   "date": "2027-02-04",
+   "time": "09:46:18",
+   "timezone": "Asia/Shanghai (UTC+8, 北京时间)",
+   "entersMonthPillar": "壬寅",
+   "prevMonthPillar": "辛丑",
+   "entersYearPillar": "丁未"
+  },
+  {
+   "name": "惊蛰",
+   "datetime": "2027-03-06 03:39:33",
+   "date": "2027-03-06",
+   "time": "03:39:33",
+   "timezone": "Asia/Shanghai (UTC+8, 北京时间)",
+   "entersMonthPillar": "癸卯",
+   "prevMonthPillar": "壬寅",
+   "entersYearPillar": "丁未"
+  },
+  {
+   "name": "清明",
+   "datetime": "2027-04-05 08:17:31",
+   "date": "2027-04-05",
+   "time": "08:17:31",
+   "timezone": "Asia/Shanghai (UTC+8, 北京时间)",
+   "entersMonthPillar": "甲辰",
+   "prevMonthPillar": "癸卯",
+   "entersYearPillar": "丁未"
+  },
+  {
+   "name": "立夏",
+   "datetime": "2027-05-06 01:25:12",
+   "date": "2027-05-06",
+   "time": "01:25:12",
+   "timezone": "Asia/Shanghai (UTC+8, 北京时间)",
+   "entersMonthPillar": "乙巳",
+   "prevMonthPillar": "甲辰",
+   "entersYearPillar": "丁未"
+  },
+  {
+   "name": "芒种",
+   "datetime": "2027-06-06 05:25:48",
+   "date": "2027-06-06",
+   "time": "05:25:48",
+   "timezone": "Asia/Shanghai (UTC+8, 北京时间)",
+   "entersMonthPillar": "丙午",
+   "prevMonthPillar": "乙巳",
+   "entersYearPillar": "丁未"
+  },
+  {
+   "name": "小暑",
+   "datetime": "2027-07-07 15:37:03",
+   "date": "2027-07-07",
+   "time": "15:37:03",
+   "timezone": "Asia/Shanghai (UTC+8, 北京时间)",
+   "entersMonthPillar": "丁未",
+   "prevMonthPillar": "丙午",
+   "entersYearPillar": "丁未"
+  },
+  {
+   "name": "立秋",
+   "datetime": "2027-08-08 01:26:46",
+   "date": "2027-08-08",
+   "time": "01:26:46",
+   "timezone": "Asia/Shanghai (UTC+8, 北京时间)",
+   "entersMonthPillar": "戊申",
+   "prevMonthPillar": "丁未",
+   "entersYearPillar": "丁未"
+  },
+  {
+   "name": "白露",
+   "datetime": "2027-09-08 04:28:28",
+   "date": "2027-09-08",
+   "time": "04:28:28",
+   "timezone": "Asia/Shanghai (UTC+8, 北京时间)",
+   "entersMonthPillar": "己酉",
+   "prevMonthPillar": "戊申",
+   "entersYearPillar": "丁未"
+  },
+  {
+   "name": "寒露",
+   "datetime": "2027-10-08 20:17:06",
+   "date": "2027-10-08",
+   "time": "20:17:06",
+   "timezone": "Asia/Shanghai (UTC+8, 北京时间)",
+   "entersMonthPillar": "庚戌",
+   "prevMonthPillar": "己酉",
+   "entersYearPillar": "丁未"
+  },
+  {
+   "name": "立冬",
+   "datetime": "2027-11-07 23:38:35",
+   "date": "2027-11-07",
+   "time": "23:38:35",
+   "timezone": "Asia/Shanghai (UTC+8, 北京时间)",
+   "entersMonthPillar": "辛亥",
+   "prevMonthPillar": "庚戌",
+   "entersYearPillar": "丁未"
+  },
+  {
+   "name": "大雪",
+   "datetime": "2027-12-07 16:37:41",
+   "date": "2027-12-07",
+   "time": "16:37:41",
+   "timezone": "Asia/Shanghai (UTC+8, 北京时间)",
+   "entersMonthPillar": "壬子",
+   "prevMonthPillar": "辛亥",
+   "entersYearPillar": "丁未"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "year": 2027,
+ "jan1MonthPillar": "庚子",
+ "note": "流月按节气「节」切换（小寒起辛丑，立春起壬寅…）；首段前 1–5 日属庚子月（2026 大雪起）",
+ "months": [
+  {
+   "index": 1,
+   "startTerm": "小寒",
+   "startDate": "2027-01-05",
+   "endDate": "2027-02-03",
+   "ganzhi": "辛丑",
+   "stem": "辛",
+   "branch": "丑",
+   "tenGodOfStem": "偏财",
+   "branchTenGod": [
+    "食神",
+    "七杀",
+    "偏财"
+   ],
+   "relationToNatal": [
+    "月柱丑戌刑",
+    "日柱酉丑半合金",
+    "时柱丑午害",
+    "时柱干丙辛合化水"
+   ]
+  },
+  {
+   "index": 2,
+   "startTerm": "立春",
+   "startDate": "2027-02-04",
+   "endDate": "2027-03-05",
+   "ganzhi": "壬寅",
+   "stem": "壬",
+   "branch": "寅",
+   "tenGodOfStem": "正官",
+   "branchTenGod": [
+    "正印",
+    "劫财",
+    "伤官"
+   ],
+   "relationToNatal": [
+    "日柱干丁壬合化木",
+    "时柱寅午半合火",
+    "时柱干丙壬冲"
+   ]
+  },
+  {
+   "index": 3,
+   "startTerm": "惊蛰",
+   "startDate": "2027-03-06",
+   "endDate": "2027-04-04",
+   "ganzhi": "癸卯",
+   "stem": "癸",
+   "branch": "卯",
+   "tenGodOfStem": "七杀",
+   "branchTenGod": [
+    "偏印"
+   ],
+   "relationToNatal": [
+    "月柱卯戌合化火",
+    "日柱卯酉冲",
+    "日柱干丁癸冲"
+   ]
+  },
+  {
+   "index": 4,
+   "startTerm": "清明",
+   "startDate": "2027-04-05",
+   "endDate": "2027-05-05",
+   "ganzhi": "甲辰",
+   "stem": "甲",
+   "branch": "辰",
+   "tenGodOfStem": "正印",
+   "branchTenGod": [
+    "伤官",
+    "偏印",
+    "七杀"
+   ],
+   "relationToNatal": [
+    "年柱卯辰害",
+    "年柱干甲己合化土",
+    "月柱辰戌冲",
+    "日柱辰酉合化金"
+   ]
+  },
+  {
+   "index": 5,
+   "startTerm": "立夏",
+   "startDate": "2027-05-06",
+   "endDate": "2027-06-05",
+   "ganzhi": "乙巳",
+   "stem": "乙",
+   "branch": "巳",
+   "tenGodOfStem": "偏印",
+   "branchTenGod": [
+    "劫财",
+    "正财",
+    "伤官"
+   ],
+   "relationToNatal": [
+    "日柱巳酉半合金"
+   ]
+  },
+  {
+   "index": 6,
+   "startTerm": "芒种",
+   "startDate": "2027-06-06",
+   "endDate": "2027-07-06",
+   "ganzhi": "丙午",
+   "stem": "丙",
+   "branch": "午",
+   "tenGodOfStem": "劫财",
+   "branchTenGod": [
+    "比肩",
+    "食神"
+   ],
+   "relationToNatal": [
+    "月柱午戌半合火",
+    "时柱午午自刑"
+   ]
+  },
+  {
+   "index": 7,
+   "startTerm": "小暑",
+   "startDate": "2027-07-07",
+   "endDate": "2027-08-07",
+   "ganzhi": "丁未",
+   "stem": "丁",
+   "branch": "未",
+   "tenGodOfStem": "比肩",
+   "branchTenGod": [
+    "食神",
+    "比肩",
+    "偏印"
+   ],
+   "relationToNatal": [
+    "年柱卯未半合木",
+    "月柱戌未刑",
+    "时柱午未合化土"
+   ]
+  },
+  {
+   "index": 8,
+   "startTerm": "立秋",
+   "startDate": "2027-08-08",
+   "endDate": "2027-09-07",
+   "ganzhi": "戊申",
+   "stem": "戊",
+   "branch": "申",
+   "tenGodOfStem": "伤官",
+   "branchTenGod": [
+    "正财",
+    "正官",
+    "伤官"
+   ],
+   "relationToNatal": []
+  },
+  {
+   "index": 9,
+   "startTerm": "白露",
+   "startDate": "2027-09-08",
+   "endDate": "2027-10-07",
+   "ganzhi": "己酉",
+   "stem": "己",
+   "branch": "酉",
+   "tenGodOfStem": "食神",
+   "branchTenGod": [
+    "偏财"
+   ],
+   "relationToNatal": [
+    "年柱卯酉冲",
+    "月柱酉戌害",
+    "月柱干甲己合化土",
+    "日柱酉酉自刑"
+   ]
+  },
+  {
+   "index": 10,
+   "startTerm": "寒露",
+   "startDate": "2027-10-08",
+   "endDate": "2027-11-06",
+   "ganzhi": "庚戌",
+   "stem": "庚",
+   "branch": "戌",
+   "tenGodOfStem": "正财",
+   "branchTenGod": [
+    "伤官",
+    "偏财",
+    "比肩"
+   ],
+   "relationToNatal": [
+    "年柱卯戌合化火",
+    "月柱干甲庚冲",
+    "日柱酉戌害",
+    "时柱午戌半合火"
+   ]
+  },
+  {
+   "index": 11,
+   "startTerm": "立冬",
+   "startDate": "2027-11-07",
+   "endDate": "2027-12-06",
+   "ganzhi": "辛亥",
+   "stem": "辛",
+   "branch": "亥",
+   "tenGodOfStem": "偏财",
+   "branchTenGod": [
+    "正官",
+    "正印"
+   ],
+   "relationToNatal": [
+    "年柱亥卯半合木",
+    "时柱干丙辛合化水"
+   ]
+  },
+  {
+   "index": 12,
+   "startTerm": "大雪",
+   "startDate": "2027-12-07",
+   "endDate": "2027-12-31",
+   "ganzhi": "壬子",
+   "stem": "壬",
+   "branch": "子",
+   "tenGodOfStem": "正官",
+   "branchTenGod": [
+    "七杀"
+   ],
+   "relationToNatal": [
+    "年柱子卯刑",
+    "日柱干丁壬合化木",
+    "时柱子午冲",
+    "时柱干丙壬冲"
+   ]
+  }
+ ]
+}

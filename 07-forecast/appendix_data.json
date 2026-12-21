@@ -1,0 +1,1723 @@
+{
+ "meta": {
+  "source": "iztro 2.5.8 (minutes1125-star__ZIWEIDOUSHU/node_modules) + lunar_python 1.5.0；由 forecast-writer 在 2026-12-21 生成",
+  "note": "本文件是 2026-12 窗口逐日流日（iztro horoscope(date)）与 2026-12 至 2028-01 流月切换点；用于 05-archive/2026-12-21 页与 key-dates 的表外补充，不替代 07-forecast/data/ 下 predictor 的全量数据",
+  "fix": "2026-12-21 lead：window_daily / ziwei_monthly_2026_2028 的命宫字段已按 iztro 语义订正（index → astrolabe.palaces[index]）；旧值误把 index 当本命宫下标。",
+  "fieldConvention": "dailyPalace = 流日命宫落的本命宫（iztro daily.index → astrolabe.palaces[index]，即 命宫=辰、兄弟=卯、夫妻=寅… 的 natal 宫名）；dailyJi = 流日化忌星，dailyJiPalace = 该星所在本命宫（星名→本命宫映射）；monthlyPalace / yearlyPalace 同理 = 流月/流年命宫落的本命宫。2026-12-21 订正：早先版本把 iztro palaceNames 当本命宫名直接索引，已重生成。"
+ },
+ "window_daily": [
+  {
+   "date": "2026-12-15",
+   "gz": "癸亥",
+   "dailyPalace": "官禄",
+   "dailyPalaceBranch": "申",
+   "dailyJi": "贪狼",
+   "dailyJiPalace": "子女",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月初七",
+   "dailyStars": [
+    "日魁@卯",
+    "日昌@卯",
+    "日鸾@辰",
+    "日钺@巳",
+    "日马@巳",
+    "日喜@戌",
+    "日曲@亥",
+    "日陀@亥",
+    "日禄@子",
+    "日羊@丑"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "gz": "甲子",
+   "dailyPalace": "仆役",
+   "dailyPalaceBranch": "酉",
+   "dailyJi": "太阳",
+   "dailyJiPalace": "夫妻",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月初八",
+   "dailyStars": [
+    "日禄@寅",
+    "日马@寅",
+    "日羊@卯",
+    "日鸾@卯",
+    "日昌@巳",
+    "日钺@未",
+    "日曲@酉",
+    "日喜@酉",
+    "日魁@丑",
+    "日陀@丑"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "gz": "乙丑",
+   "dailyPalace": "迁移",
+   "dailyPalaceBranch": "戌",
+   "dailyJi": "太阴",
+   "dailyJiPalace": "财帛",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月初九",
+   "dailyStars": [
+    "日陀@寅",
+    "日鸾@寅",
+    "日禄@卯",
+    "日羊@辰",
+    "日昌@午",
+    "日钺@申",
+    "日曲@申",
+    "日喜@申",
+    "日马@亥",
+    "日魁@子"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "gz": "丙寅",
+   "dailyPalace": "疾厄",
+   "dailyPalaceBranch": "亥",
+   "dailyJi": "廉贞",
+   "dailyJiPalace": "仆役",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月初十",
+   "dailyStars": [
+    "日陀@辰",
+    "日禄@巳",
+    "日曲@午",
+    "日羊@午",
+    "日喜@未",
+    "日昌@申",
+    "日马@申",
+    "日钺@酉",
+    "日魁@亥",
+    "日鸾@丑"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "gz": "丁卯",
+   "dailyPalace": "财帛",
+   "dailyPalaceBranch": "子",
+   "dailyJi": "巨门",
+   "dailyJiPalace": "夫妻",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月十一",
+   "dailyStars": [
+    "日曲@巳",
+    "日陀@巳",
+    "日马@巳",
+    "日禄@午",
+    "日喜@午",
+    "日羊@未",
+    "日钺@酉",
+    "日昌@酉",
+    "日魁@亥",
+    "日鸾@子"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "gz": "戊辰",
+   "dailyPalace": "子女",
+   "dailyPalaceBranch": "丑",
+   "dailyJi": "天机",
+   "dailyJiPalace": "命宫",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月十二",
+   "dailyStars": [
+    "日马@寅",
+    "日陀@辰",
+    "日禄@巳",
+    "日喜@巳",
+    "日曲@午",
+    "日羊@午",
+    "日钺@未",
+    "日昌@申",
+    "日鸾@亥",
+    "日魁@丑"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "gz": "己巳",
+   "dailyPalace": "夫妻",
+   "dailyPalaceBranch": "寅",
+   "dailyJi": "文曲",
+   "dailyJiPalace": "迁移",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月十三",
+   "dailyStars": [
+    "日喜@辰",
+    "日曲@巳",
+    "日陀@巳",
+    "日禄@午",
+    "日羊@未",
+    "日钺@申",
+    "日昌@酉",
+    "日鸾@戌",
+    "日马@亥",
+    "日魁@子"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "gz": "庚午",
+   "dailyPalace": "兄弟",
+   "dailyPalaceBranch": "卯",
+   "dailyJi": "天同",
+   "dailyJiPalace": "财帛",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月十四",
+   "dailyStars": [
+    "日曲@卯",
+    "日喜@卯",
+    "日钺@未",
+    "日陀@未",
+    "日禄@申",
+    "日马@申",
+    "日羊@酉",
+    "日鸾@酉",
+    "日昌@亥",
+    "日魁@丑"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "gz": "辛未",
+   "dailyPalace": "命宫",
+   "dailyPalaceBranch": "辰",
+   "dailyJi": "文昌",
+   "dailyJiPalace": "命宫",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月十五",
+   "dailyStars": [
+    "日钺@寅",
+    "日曲@寅",
+    "日喜@寅",
+    "日马@巳",
+    "日魁@午",
+    "日陀@申",
+    "日鸾@申",
+    "日禄@酉",
+    "日羊@戌",
+    "日昌@子"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "gz": "壬申",
+   "dailyPalace": "父母",
+   "dailyPalaceBranch": "巳",
+   "dailyJi": "武曲",
+   "dailyJiPalace": "子女",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月十六",
+   "dailyStars": [
+    "日昌@寅",
+    "日马@寅",
+    "日魁@卯",
+    "日钺@巳",
+    "日鸾@未",
+    "日陀@戌",
+    "日禄@亥",
+    "日曲@子",
+    "日羊@子",
+    "日喜@丑"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "gz": "癸酉",
+   "dailyPalace": "福德",
+   "dailyPalaceBranch": "午",
+   "dailyJi": "贪狼",
+   "dailyJiPalace": "子女",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月十七",
+   "dailyStars": [
+    "日魁@卯",
+    "日昌@卯",
+    "日钺@巳",
+    "日鸾@午",
+    "日曲@亥",
+    "日陀@亥",
+    "日马@亥",
+    "日禄@子",
+    "日喜@子",
+    "日羊@丑"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "gz": "甲戌",
+   "dailyPalace": "田宅",
+   "dailyPalaceBranch": "未",
+   "dailyJi": "太阳",
+   "dailyJiPalace": "夫妻",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月十八",
+   "dailyStars": [
+    "日禄@寅",
+    "日羊@卯",
+    "日昌@巳",
+    "日鸾@巳",
+    "日钺@未",
+    "日马@申",
+    "日曲@酉",
+    "日喜@亥",
+    "日魁@丑",
+    "日陀@丑"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "gz": "乙亥",
+   "dailyPalace": "官禄",
+   "dailyPalaceBranch": "申",
+   "dailyJi": "太阴",
+   "dailyJiPalace": "财帛",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月十九",
+   "dailyStars": [
+    "日陀@寅",
+    "日禄@卯",
+    "日羊@辰",
+    "日鸾@辰",
+    "日马@巳",
+    "日昌@午",
+    "日钺@申",
+    "日曲@申",
+    "日喜@戌",
+    "日魁@子"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "gz": "丙子",
+   "dailyPalace": "仆役",
+   "dailyPalaceBranch": "酉",
+   "dailyJi": "廉贞",
+   "dailyJiPalace": "仆役",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月二十",
+   "dailyStars": [
+    "日马@寅",
+    "日鸾@卯",
+    "日陀@辰",
+    "日禄@巳",
+    "日曲@午",
+    "日羊@午",
+    "日昌@申",
+    "日钺@酉",
+    "日喜@酉",
+    "日魁@亥"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "gz": "丁丑",
+   "dailyPalace": "迁移",
+   "dailyPalaceBranch": "戌",
+   "dailyJi": "巨门",
+   "dailyJiPalace": "夫妻",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月廿一",
+   "dailyStars": [
+    "日鸾@寅",
+    "日曲@巳",
+    "日陀@巳",
+    "日禄@午",
+    "日羊@未",
+    "日喜@申",
+    "日钺@酉",
+    "日昌@酉",
+    "日魁@亥",
+    "日马@亥"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "gz": "戊寅",
+   "dailyPalace": "疾厄",
+   "dailyPalaceBranch": "亥",
+   "dailyJi": "天机",
+   "dailyJiPalace": "命宫",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月廿二",
+   "dailyStars": [
+    "日陀@辰",
+    "日禄@巳",
+    "日曲@午",
+    "日羊@午",
+    "日钺@未",
+    "日喜@未",
+    "日昌@申",
+    "日马@申",
+    "日魁@丑",
+    "日鸾@丑"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "gz": "己卯",
+   "dailyPalace": "财帛",
+   "dailyPalaceBranch": "子",
+   "dailyJi": "文曲",
+   "dailyJiPalace": "迁移",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月廿三",
+   "dailyStars": [
+    "日曲@巳",
+    "日陀@巳",
+    "日马@巳",
+    "日禄@午",
+    "日喜@午",
+    "日羊@未",
+    "日钺@申",
+    "日昌@酉",
+    "日魁@子",
+    "日鸾@子"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "gz": "庚辰",
+   "dailyPalace": "子女",
+   "dailyPalaceBranch": "丑",
+   "dailyJi": "天同",
+   "dailyJiPalace": "财帛",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月廿四",
+   "dailyStars": [
+    "日马@寅",
+    "日曲@卯",
+    "日喜@巳",
+    "日钺@未",
+    "日陀@未",
+    "日禄@申",
+    "日羊@酉",
+    "日昌@亥",
+    "日鸾@亥",
+    "日魁@丑"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "gz": "辛巳",
+   "dailyPalace": "夫妻",
+   "dailyPalaceBranch": "寅",
+   "dailyJi": "文昌",
+   "dailyJiPalace": "命宫",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月廿五",
+   "dailyStars": [
+    "日钺@寅",
+    "日曲@寅",
+    "日喜@辰",
+    "日魁@午",
+    "日陀@申",
+    "日禄@酉",
+    "日羊@戌",
+    "日鸾@戌",
+    "日马@亥",
+    "日昌@子"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "gz": "壬午",
+   "dailyPalace": "兄弟",
+   "dailyPalaceBranch": "卯",
+   "dailyJi": "武曲",
+   "dailyJiPalace": "子女",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月廿六",
+   "dailyStars": [
+    "日昌@寅",
+    "日魁@卯",
+    "日喜@卯",
+    "日钺@巳",
+    "日马@申",
+    "日鸾@酉",
+    "日陀@戌",
+    "日禄@亥",
+    "日曲@子",
+    "日羊@子"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "gz": "癸未",
+   "dailyPalace": "命宫",
+   "dailyPalaceBranch": "辰",
+   "dailyJi": "贪狼",
+   "dailyJiPalace": "子女",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月廿七",
+   "dailyStars": [
+    "日喜@寅",
+    "日魁@卯",
+    "日昌@卯",
+    "日钺@巳",
+    "日马@巳",
+    "日鸾@申",
+    "日曲@亥",
+    "日陀@亥",
+    "日禄@子",
+    "日羊@丑"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "gz": "甲申",
+   "dailyPalace": "父母",
+   "dailyPalaceBranch": "巳",
+   "dailyJi": "太阳",
+   "dailyJiPalace": "夫妻",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月廿八",
+   "dailyStars": [
+    "日禄@寅",
+    "日马@寅",
+    "日羊@卯",
+    "日昌@巳",
+    "日钺@未",
+    "日鸾@未",
+    "日曲@酉",
+    "日魁@丑",
+    "日陀@丑",
+    "日喜@丑"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "gz": "乙酉",
+   "dailyPalace": "福德",
+   "dailyPalaceBranch": "午",
+   "dailyJi": "太阴",
+   "dailyJiPalace": "财帛",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月廿九",
+   "dailyStars": [
+    "日陀@寅",
+    "日禄@卯",
+    "日羊@辰",
+    "日昌@午",
+    "日鸾@午",
+    "日钺@申",
+    "日曲@申",
+    "日马@亥",
+    "日魁@子",
+    "日喜@子"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "gz": "丙戌",
+   "dailyPalace": "田宅",
+   "dailyPalaceBranch": "未",
+   "dailyJi": "廉贞",
+   "dailyJiPalace": "仆役",
+   "monthlyGz": "庚子",
+   "monthlyPalace": "夫妻",
+   "monthlyJi": "天同",
+   "monthlyJiPalace": "财帛",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年冬月三十",
+   "dailyStars": [
+    "日陀@辰",
+    "日禄@巳",
+    "日鸾@巳",
+    "日曲@午",
+    "日羊@午",
+    "日昌@申",
+    "日马@申",
+    "日钺@酉",
+    "日魁@亥",
+    "日喜@亥"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "gz": "丁亥",
+   "dailyPalace": "兄弟",
+   "dailyPalaceBranch": "卯",
+   "dailyJi": "巨门",
+   "dailyJiPalace": "夫妻",
+   "monthlyGz": "辛丑",
+   "monthlyPalace": "兄弟",
+   "monthlyJi": "文昌",
+   "monthlyJiPalace": "命宫",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年腊月初一",
+   "dailyStars": [
+    "日鸾@辰",
+    "日曲@巳",
+    "日陀@巳",
+    "日马@巳",
+    "日禄@午",
+    "日羊@未",
+    "日钺@酉",
+    "日昌@酉",
+    "日喜@戌",
+    "日魁@亥"
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "gz": "戊子",
+   "dailyPalace": "命宫",
+   "dailyPalaceBranch": "辰",
+   "dailyJi": "天机",
+   "dailyJiPalace": "命宫",
+   "monthlyGz": "辛丑",
+   "monthlyPalace": "兄弟",
+   "monthlyJi": "文昌",
+   "monthlyJiPalace": "命宫",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年腊月初二",
+   "dailyStars": [
+    "日马@寅",
+    "日鸾@卯",
+    "日陀@辰",
+    "日禄@巳",
+    "日曲@午",
+    "日羊@午",
+    "日钺@未",
+    "日昌@申",
+    "日喜@酉",
+    "日魁@丑"
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "gz": "己丑",
+   "dailyPalace": "父母",
+   "dailyPalaceBranch": "巳",
+   "dailyJi": "文曲",
+   "dailyJiPalace": "迁移",
+   "monthlyGz": "辛丑",
+   "monthlyPalace": "兄弟",
+   "monthlyJi": "文昌",
+   "monthlyJiPalace": "命宫",
+   "yearlyGz": "丙午",
+   "yearlyPalace": "福德",
+   "yearlyJi": "廉贞",
+   "yearlyJiPalace": "仆役",
+   "lunarDate": "二〇二六年腊月初三",
+   "dailyStars": [
+    "日鸾@寅",
+    "日曲@巳",
+    "日陀@巳",
+    "日禄@午",
+    "日羊@未",
+    "日钺@申",
+    "日喜@申",
+    "日昌@酉",
+    "日马@亥",
+    "日魁@子"
+   ]
+  }
+ ],
+ "ziwei_monthly_2026_2028": [
+  {
+   "gz": "己亥",
+   "index": 11,
+   "palace": "子女",
+   "palaceBranch": "丑",
+   "mutagen": [
+    "武曲",
+    "贪狼",
+    "天梁",
+    "文曲"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "武曲",
+     "natalPalace": "子女"
+    },
+    {
+     "type": "权",
+     "star": "贪狼",
+     "natalPalace": "子女"
+    },
+    {
+     "type": "科",
+     "star": "天梁",
+     "natalPalace": "命宫"
+    },
+    {
+     "type": "忌",
+     "star": "文曲",
+     "natalPalace": "迁移"
+    }
+   ],
+   "approxStart": "2026-12-01",
+   "yearlyGzAtStart": "丙午",
+   "approxEnd": "2026-12-08",
+   "palaceIndexNatal": 11,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "庚子",
+   "index": 0,
+   "palace": "夫妻",
+   "palaceBranch": "寅",
+   "mutagen": [
+    "太阳",
+    "武曲",
+    "太阴",
+    "天同"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "太阳",
+     "natalPalace": "夫妻"
+    },
+    {
+     "type": "权",
+     "star": "武曲",
+     "natalPalace": "子女"
+    },
+    {
+     "type": "科",
+     "star": "太阴",
+     "natalPalace": "财帛"
+    },
+    {
+     "type": "忌",
+     "star": "天同",
+     "natalPalace": "财帛"
+    }
+   ],
+   "approxStart": "2026-12-09",
+   "yearlyGzAtStart": "丙午",
+   "approxEnd": "2027-01-07",
+   "palaceIndexNatal": 0,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "辛丑",
+   "index": 1,
+   "palace": "兄弟",
+   "palaceBranch": "卯",
+   "mutagen": [
+    "巨门",
+    "太阳",
+    "文曲",
+    "文昌"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "巨门",
+     "natalPalace": "夫妻"
+    },
+    {
+     "type": "权",
+     "star": "太阳",
+     "natalPalace": "夫妻"
+    },
+    {
+     "type": "科",
+     "star": "文曲",
+     "natalPalace": "迁移"
+    },
+    {
+     "type": "忌",
+     "star": "文昌",
+     "natalPalace": "命宫"
+    }
+   ],
+   "approxStart": "2027-01-08",
+   "yearlyGzAtStart": "丙午",
+   "approxEnd": "2027-02-05",
+   "palaceIndexNatal": 1,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "壬寅",
+   "index": 3,
+   "palace": "父母",
+   "palaceBranch": "巳",
+   "mutagen": [
+    "天梁",
+    "紫微",
+    "左辅",
+    "武曲"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "天梁",
+     "natalPalace": "命宫"
+    },
+    {
+     "type": "权",
+     "star": "紫微",
+     "natalPalace": "父母"
+    },
+    {
+     "type": "科",
+     "star": "左辅",
+     "natalPalace": "财帛"
+    },
+    {
+     "type": "忌",
+     "star": "武曲",
+     "natalPalace": "子女"
+    }
+   ],
+   "approxStart": "2027-02-06",
+   "yearlyGzAtStart": "丁未",
+   "approxEnd": "2027-03-07",
+   "palaceIndexNatal": 3,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "癸卯",
+   "index": 4,
+   "palace": "福德",
+   "palaceBranch": "午",
+   "mutagen": [
+    "破军",
+    "巨门",
+    "太阴",
+    "贪狼"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "破军",
+     "natalPalace": "仆役"
+    },
+    {
+     "type": "权",
+     "star": "巨门",
+     "natalPalace": "夫妻"
+    },
+    {
+     "type": "科",
+     "star": "太阴",
+     "natalPalace": "财帛"
+    },
+    {
+     "type": "忌",
+     "star": "贪狼",
+     "natalPalace": "子女"
+    }
+   ],
+   "approxStart": "2027-03-08",
+   "yearlyGzAtStart": "丁未",
+   "approxEnd": "2027-04-06",
+   "palaceIndexNatal": 4,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "甲辰",
+   "index": 5,
+   "palace": "田宅",
+   "palaceBranch": "未",
+   "mutagen": [
+    "廉贞",
+    "破军",
+    "武曲",
+    "太阳"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "廉贞",
+     "natalPalace": "仆役"
+    },
+    {
+     "type": "权",
+     "star": "破军",
+     "natalPalace": "仆役"
+    },
+    {
+     "type": "科",
+     "star": "武曲",
+     "natalPalace": "子女"
+    },
+    {
+     "type": "忌",
+     "star": "太阳",
+     "natalPalace": "夫妻"
+    }
+   ],
+   "approxStart": "2027-04-07",
+   "yearlyGzAtStart": "丁未",
+   "approxEnd": "2027-05-05",
+   "palaceIndexNatal": 5,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "乙巳",
+   "index": 6,
+   "palace": "官禄",
+   "palaceBranch": "申",
+   "mutagen": [
+    "天机",
+    "天梁",
+    "紫微",
+    "太阴"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "天机",
+     "natalPalace": "命宫"
+    },
+    {
+     "type": "权",
+     "star": "天梁",
+     "natalPalace": "命宫"
+    },
+    {
+     "type": "科",
+     "star": "紫微",
+     "natalPalace": "父母"
+    },
+    {
+     "type": "忌",
+     "star": "太阴",
+     "natalPalace": "财帛"
+    }
+   ],
+   "approxStart": "2027-05-06",
+   "yearlyGzAtStart": "丁未",
+   "approxEnd": "2027-06-04",
+   "palaceIndexNatal": 6,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "丙午",
+   "index": 7,
+   "palace": "仆役",
+   "palaceBranch": "酉",
+   "mutagen": [
+    "天同",
+    "天机",
+    "文昌",
+    "廉贞"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "天同",
+     "natalPalace": "财帛"
+    },
+    {
+     "type": "权",
+     "star": "天机",
+     "natalPalace": "命宫"
+    },
+    {
+     "type": "科",
+     "star": "文昌",
+     "natalPalace": "命宫"
+    },
+    {
+     "type": "忌",
+     "star": "廉贞",
+     "natalPalace": "仆役"
+    }
+   ],
+   "approxStart": "2027-06-05",
+   "yearlyGzAtStart": "丁未",
+   "approxEnd": "2027-07-03",
+   "palaceIndexNatal": 7,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "丁未",
+   "index": 8,
+   "palace": "迁移",
+   "palaceBranch": "戌",
+   "mutagen": [
+    "太阴",
+    "天同",
+    "天机",
+    "巨门"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "太阴",
+     "natalPalace": "财帛"
+    },
+    {
+     "type": "权",
+     "star": "天同",
+     "natalPalace": "财帛"
+    },
+    {
+     "type": "科",
+     "star": "天机",
+     "natalPalace": "命宫"
+    },
+    {
+     "type": "忌",
+     "star": "巨门",
+     "natalPalace": "夫妻"
+    }
+   ],
+   "approxStart": "2027-07-04",
+   "yearlyGzAtStart": "丁未",
+   "approxEnd": "2027-08-01",
+   "palaceIndexNatal": 8,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "戊申",
+   "index": 9,
+   "palace": "疾厄",
+   "palaceBranch": "亥",
+   "mutagen": [
+    "贪狼",
+    "太阴",
+    "右弼",
+    "天机"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "贪狼",
+     "natalPalace": "子女"
+    },
+    {
+     "type": "权",
+     "star": "太阴",
+     "natalPalace": "财帛"
+    },
+    {
+     "type": "科",
+     "star": "右弼",
+     "natalPalace": "夫妻"
+    },
+    {
+     "type": "忌",
+     "star": "天机",
+     "natalPalace": "命宫"
+    }
+   ],
+   "approxStart": "2027-08-02",
+   "yearlyGzAtStart": "丁未",
+   "approxEnd": "2027-08-31",
+   "palaceIndexNatal": 9,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "己酉",
+   "index": 10,
+   "palace": "财帛",
+   "palaceBranch": "子",
+   "mutagen": [
+    "武曲",
+    "贪狼",
+    "天梁",
+    "文曲"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "武曲",
+     "natalPalace": "子女"
+    },
+    {
+     "type": "权",
+     "star": "贪狼",
+     "natalPalace": "子女"
+    },
+    {
+     "type": "科",
+     "star": "天梁",
+     "natalPalace": "命宫"
+    },
+    {
+     "type": "忌",
+     "star": "文曲",
+     "natalPalace": "迁移"
+    }
+   ],
+   "approxStart": "2027-09-01",
+   "yearlyGzAtStart": "丁未",
+   "approxEnd": "2027-09-29",
+   "palaceIndexNatal": 10,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "庚戌",
+   "index": 11,
+   "palace": "子女",
+   "palaceBranch": "丑",
+   "mutagen": [
+    "太阳",
+    "武曲",
+    "太阴",
+    "天同"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "太阳",
+     "natalPalace": "夫妻"
+    },
+    {
+     "type": "权",
+     "star": "武曲",
+     "natalPalace": "子女"
+    },
+    {
+     "type": "科",
+     "star": "太阴",
+     "natalPalace": "财帛"
+    },
+    {
+     "type": "忌",
+     "star": "天同",
+     "natalPalace": "财帛"
+    }
+   ],
+   "approxStart": "2027-09-30",
+   "yearlyGzAtStart": "丁未",
+   "approxEnd": "2027-10-28",
+   "palaceIndexNatal": 11,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "辛亥",
+   "index": 0,
+   "palace": "夫妻",
+   "palaceBranch": "寅",
+   "mutagen": [
+    "巨门",
+    "太阳",
+    "文曲",
+    "文昌"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "巨门",
+     "natalPalace": "夫妻"
+    },
+    {
+     "type": "权",
+     "star": "太阳",
+     "natalPalace": "夫妻"
+    },
+    {
+     "type": "科",
+     "star": "文曲",
+     "natalPalace": "迁移"
+    },
+    {
+     "type": "忌",
+     "star": "文昌",
+     "natalPalace": "命宫"
+    }
+   ],
+   "approxStart": "2027-10-29",
+   "yearlyGzAtStart": "丁未",
+   "approxEnd": "2027-11-27",
+   "palaceIndexNatal": 0,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "壬子",
+   "index": 1,
+   "palace": "兄弟",
+   "palaceBranch": "卯",
+   "mutagen": [
+    "天梁",
+    "紫微",
+    "左辅",
+    "武曲"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "天梁",
+     "natalPalace": "命宫"
+    },
+    {
+     "type": "权",
+     "star": "紫微",
+     "natalPalace": "父母"
+    },
+    {
+     "type": "科",
+     "star": "左辅",
+     "natalPalace": "财帛"
+    },
+    {
+     "type": "忌",
+     "star": "武曲",
+     "natalPalace": "子女"
+    }
+   ],
+   "approxStart": "2027-11-28",
+   "yearlyGzAtStart": "丁未",
+   "approxEnd": "2027-12-27",
+   "palaceIndexNatal": 1,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "癸丑",
+   "index": 2,
+   "palace": "命宫",
+   "palaceBranch": "辰",
+   "mutagen": [
+    "破军",
+    "巨门",
+    "太阴",
+    "贪狼"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "破军",
+     "natalPalace": "仆役"
+    },
+    {
+     "type": "权",
+     "star": "巨门",
+     "natalPalace": "夫妻"
+    },
+    {
+     "type": "科",
+     "star": "太阴",
+     "natalPalace": "财帛"
+    },
+    {
+     "type": "忌",
+     "star": "贪狼",
+     "natalPalace": "子女"
+    }
+   ],
+   "approxStart": "2027-12-28",
+   "yearlyGzAtStart": "丁未",
+   "approxEnd": "2028-01-25",
+   "palaceIndexNatal": 2,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  },
+  {
+   "gz": "甲寅",
+   "index": 4,
+   "palace": "福德",
+   "palaceBranch": "午",
+   "mutagen": [
+    "廉贞",
+    "破军",
+    "武曲",
+    "太阳"
+   ],
+   "mutagenPalaces": [
+    {
+     "type": "禄",
+     "star": "廉贞",
+     "natalPalace": "仆役"
+    },
+    {
+     "type": "权",
+     "star": "破军",
+     "natalPalace": "仆役"
+    },
+    {
+     "type": "科",
+     "star": "武曲",
+     "natalPalace": "子女"
+    },
+    {
+     "type": "忌",
+     "star": "太阳",
+     "natalPalace": "夫妻"
+    }
+   ],
+   "approxStart": "2028-01-26",
+   "yearlyGzAtStart": "戊申",
+   "approxEnd": "2028-01-31",
+   "palaceIndexNatal": 4,
+   "palaceNote": "2026-12-21 lead 订正：palace/palaceBranch = 流月命宫所在本命宫（astrolabe.palaces[monthly.index]）"
+  }
+ ],
+ "window_bazi_daily": [
+  {
+   "date": "2026-12-15",
+   "dayGz": "癸亥",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-16",
+   "dayGz": "甲子",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-17",
+   "dayGz": "乙丑",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-18",
+   "dayGz": "丙寅",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-19",
+   "dayGz": "丁卯",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-20",
+   "dayGz": "戊辰",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-21",
+   "dayGz": "己巳",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-22",
+   "dayGz": "庚午",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-23",
+   "dayGz": "辛未",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-24",
+   "dayGz": "壬申",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-25",
+   "dayGz": "癸酉",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-26",
+   "dayGz": "甲戌",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-27",
+   "dayGz": "乙亥",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-28",
+   "dayGz": "丙子",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-29",
+   "dayGz": "丁丑",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-30",
+   "dayGz": "戊寅",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2026-12-31",
+   "dayGz": "己卯",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2027-01-01",
+   "dayGz": "庚辰",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2027-01-02",
+   "dayGz": "辛巳",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2027-01-03",
+   "dayGz": "壬午",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2027-01-04",
+   "dayGz": "癸未",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2027-01-05",
+   "dayGz": "甲申",
+   "monthGz": "庚子",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2027-01-06",
+   "dayGz": "乙酉",
+   "monthGz": "辛丑",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2027-01-07",
+   "dayGz": "丙戌",
+   "monthGz": "辛丑",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2027-01-08",
+   "dayGz": "丁亥",
+   "monthGz": "辛丑",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2027-01-09",
+   "dayGz": "戊子",
+   "monthGz": "辛丑",
+   "yearGz": "丙午"
+  },
+  {
+   "date": "2027-01-10",
+   "dayGz": "己丑",
+   "monthGz": "辛丑",
+   "yearGz": "丙午"
+  }
+ ],
+ "bazi_monthly_2026_2028": [
+  {
+   "start": "2026-11-01",
+   "gz": "戊戌",
+   "tenGod": "正印",
+   "yearGz": "丙午",
+   "rel": [
+    "害日支(酉)",
+    "半合火(时支午+戌)"
+   ]
+  },
+  {
+   "start": "2026-11-08",
+   "gz": "己亥",
+   "tenGod": "偏印",
+   "yearGz": "丙午",
+   "rel": [
+    "伏吟年干"
+   ]
+  },
+  {
+   "start": "2026-12-08",
+   "gz": "庚子",
+   "tenGod": "正官",
+   "yearGz": "丙午",
+   "rel": [
+    "冲时支(午)"
+   ]
+  },
+  {
+   "start": "2027-01-06",
+   "gz": "辛丑",
+   "tenGod": "七杀",
+   "yearGz": "丙午",
+   "rel": [
+    "害时支(午)",
+    "半合金(日支酉+丑)"
+   ]
+  },
+  {
+   "start": "2027-02-05",
+   "gz": "壬寅",
+   "tenGod": "正财",
+   "yearGz": "丁未",
+   "rel": [
+    "半合火(时支午+寅)"
+   ]
+  },
+  {
+   "start": "2027-03-07",
+   "gz": "癸卯",
+   "tenGod": "偏财",
+   "yearGz": "丁未",
+   "rel": [
+    "冲日支(酉)"
+   ]
+  },
+  {
+   "start": "2027-04-06",
+   "gz": "甲辰",
+   "tenGod": "伤官",
+   "yearGz": "丁未",
+   "rel": [
+    "合年干(己)",
+    "合日支(酉)"
+   ]
+  },
+  {
+   "start": "2027-05-07",
+   "gz": "乙巳",
+   "tenGod": "食神",
+   "yearGz": "丁未",
+   "rel": [
+    "半合金(日支酉+巳)"
+   ]
+  },
+  {
+   "start": "2027-06-07",
+   "gz": "丙午",
+   "tenGod": "劫财",
+   "yearGz": "丁未",
+   "rel": [
+    "伏吟时支(午)",
+    "自刑时支"
+   ]
+  },
+  {
+   "start": "2027-07-08",
+   "gz": "丁未",
+   "tenGod": "比肩",
+   "yearGz": "丁未",
+   "rel": [
+    "合时支(午)"
+   ]
+  },
+  {
+   "start": "2027-08-09",
+   "gz": "戊申",
+   "tenGod": "正印",
+   "yearGz": "丁未",
+   "rel": []
+  },
+  {
+   "start": "2027-09-09",
+   "gz": "己酉",
+   "tenGod": "偏印",
+   "yearGz": "丁未",
+   "rel": [
+    "伏吟年干",
+    "伏吟日支(酉)",
+    "自刑日支"
+   ]
+  },
+  {
+   "start": "2027-10-09",
+   "gz": "庚戌",
+   "tenGod": "正官",
+   "yearGz": "丁未",
+   "rel": [
+    "害日支(酉)",
+    "半合火(时支午+戌)"
+   ]
+  },
+  {
+   "start": "2027-11-08",
+   "gz": "辛亥",
+   "tenGod": "七杀",
+   "yearGz": "丁未",
+   "rel": []
+  },
+  {
+   "start": "2027-12-08",
+   "gz": "壬子",
+   "tenGod": "正财",
+   "yearGz": "丁未",
+   "rel": [
+    "冲时支(午)"
+   ]
+  }
+ ]
+}
