@@ -6,9 +6,9 @@ created: "2026-12-21"
 updated: "2026-12-21"
 sources:
   - "本库 01-bazi/README.md、02-ziwei/README.md、03-cross-method/README.md"
-  - "07-forecast/data/*.json（06-tools/forecast_100y.mjs：iztro 2.5.8；06-tools/bazi_100y.py：lunar_python 1.4.9/lunar_python 1.5.0；huangli_2027.json）"
+  - "07-forecast/data/*.json（06-tools/forecast_100y.mjs：iztro 2.5.8；06-tools/bazi_100y.py：lunar_python 1.4.9；huangli_2027.json）"
   - "07-forecast/tables/*.md（07-forecast/build_tables.py 从 data/*.json 生成）"
-  - "07-forecast/appendix_data.json（2026-12 窗口逐日流日 / 流月，iztro 2.5.8 + lunar_python 1.5.0）"
+  - "07-forecast/appendix_data.json（2026-12 窗口逐日流日 / 流月，iztro 2.5.8 + lunar_python 1.4.9）"
 ---
 
 # 百年推算（2027–2126）
@@ -483,16 +483,16 @@ python3 07-forecast/build_tables.py --write
 | `huangli_2027.json`（365 天宜忌） | predictor（lunar_python 通书） | `key-dates.md` §四（`tables/huangli-2027.md`、`tables/huangli-days-2027.md`） |
 
 **脚本**：`07-forecast/build_tables.py` — 读 `data/*.json`，写 `tables/*.md`；不依赖第三方库（八字月柱列若环境里没有 lunar_python，会退回脚本内置的 2027 节气换月表 `FALLBACK_2027`）。
-**另**：`07-forecast/appendix_data.json`（iztro 2.5.8 + lunar_python 1.5.0；`window_daily` / `ziwei_monthly_2026_2028` 的命宫字段 2026-12-21 由 lead 按 `astrolabe.palaces[index]` 订正）= 2026-12-15 ~ 2027-01-10 的逐日流日（流日命宫落本命宫 / 流日忌星→落宫 + 流日星）+ 2026-12 ~ 2028-01 的流月切换点；用于 `05-archive/2026-12-21-起点与剩余窗口.md` 与 key-dates 的表外补充。
+**另**：`07-forecast/appendix_data.json`（iztro 2.5.8 + lunar_python 1.4.9；`window_daily` / `ziwei_monthly_2026_2028` 的命宫字段 2026-12-21 由 lead 按 `astrolabe.palaces[index]` 订正）= 2026-12-15 ~ 2027-01-10 的逐日流日（流日命宫落本命宫 / 流日忌星→落宫 + 流日星）+ 2026-12 ~ 2028-01 的流月切换点；用于 `05-archive/2026-12-21-起点与剩余窗口.md` 与 key-dates 的表外补充。
 **表格目录 `07-forecast/tables/`**：`yearly-100.md`（102 行）、`yearly-2027-2035.md`（11 行）、`yearly-2036-2126.md`（93 行）、`decadal.md`（12 行）、`decadal-vs-dayun.md`（22 行）、`monthly-2027.md`（14 行）、`bazi-monthly-2027.md`（14 行）、`key-days-2027.md`（38 行）、`huangli-2027.md`（17 行）、`huangli-days-2027.md`（369 行）。
 
 **校验记录（2026-12-21）**：
 - `ziwei_yearly_2027_2126.json` 的 100 行（干支 / 流年命宫 / 流年忌→落宫 / 四化禄）与 forecast-writer 独立 iztro dump 逐行比对：**0 处不一致**。
 - `ziwei_key_days_2027.json` 的 36 个高危日 与独立逐日扫描比对：**一致**。
 - §一 大限四化（禄/权/科/忌）与独立 dump 比对：一致；§二 双轨表里八字大运「主口径逆排」与 `bazi_dayun.json` `steps` 一致（顺排列只作备查）。
-- `key-dates.md` §3a 的 2027–2036 正月初一、§附录 B 的 12 节时刻：lunar_python 1.5.0 逐个算过；§3d 的落宫年份：与 `ziwei_yearly_2027_2126.json` 逐年核对。
+- `key-dates.md` §3a 的 2027–2036 正月初一、§附录 B 的 12 节时刻：lunar_python 1.4.9 逐个算过；§3d 的落宫年份：与 `ziwei_yearly_2027_2126.json` 逐年核对。
 - `2027 八字月柱`（build 的 `monthly-2027.md` 最右列）用的是 lunar_python `getMonthInGanZhiExact`，与 `data/bazi_monthly_2027.json` 的 `startDate` 换月日一致（小寒 01-05 22:09 → 01-06 起辛丑）。
-- 2026-12-21 lead 复核（iztro 2.5.8 + lunar_python 1.5.0 重算）：iztro `horoscope(k).palaceNames` 是「以流 X 命宫为第一宫的宫名序列」，**不能**直接当本命宫名用——流 X 命宫落的本命宫 = `astrolabe.palaces[h.index]`，流 X 忌星落宫 = 该星所在本命宫。`appendix_data.json` 的 `window_daily` / `ziwei_monthly_2026_2028` 已按此订正（lead 改，`fieldConvention` 字段有说明）；`data/ziwei_key_days_2027.json` 等 predictor 数据原本就是正确口径。订正后与本文 §四 表、`key-dates.md` 的全部宫位一致。
+- 2026-12-21 lead 复核（iztro 2.5.8 + lunar_python 1.4.9 重算）：iztro `horoscope(k).palaceNames` 是「以流 X 命宫为第一宫的宫名序列」，**不能**直接当本命宫名用——流 X 命宫落的本命宫 = `astrolabe.palaces[h.index]`，流 X 忌星落宫 = 该星所在本命宫。`appendix_data.json` 的 `window_daily` / `ziwei_monthly_2026_2028` 已按此订正（lead 改，`fieldConvention` 字段有说明）；`data/ziwei_key_days_2027.json` 等 predictor 数据原本就是正确口径。订正后与本文 §四 表、`key-dates.md` 的全部宫位一致。
 
 ---
 

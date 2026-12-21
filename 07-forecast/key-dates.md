@@ -9,8 +9,8 @@ sources:
   - "07-forecast/data/solar_terms_2027.json、bazi_monthly_2027.json（06-tools/bazi_100y.py 生成）"
   - "07-forecast/data/huangli_2027.json（lunar_python 1.4.9 通书宜忌，365 天）→ 由 07-forecast/build_tables.py 生成 tables/huangli-2027.md"
   - "07-forecast/data/ziwei_yearly_2027_2126.json（§3d 年份表逐项核对）"
-  - "07-forecast/appendix_data.json（逐日流日 / 2026-12 至 2028-01 流月，iztro 2.5.8 + lunar_python 1.5.0，forecast-writer 2026-12-21）"
-  - "节气时刻 / 正月初一：lunar_python 1.5.0 2027–2036（附录 B，北京时间 UTC+8）"
+  - "07-forecast/appendix_data.json（逐日流日 / 2026-12 至 2028-01 流月，iztro 2.5.8 + lunar_python 1.4.9，forecast-writer 2026-12-21）"
+  - "节气时刻 / 正月初一：lunar_python 1.4.9 2027–2036（附录 B，北京时间 UTC+8）"
   - "日月食日期：天文常识（见 §三 3c 注，未经本库程序校验）"
 ---
 
@@ -253,7 +253,7 @@ sources:
 - `07-forecast/data/ziwei_key_days_2027.json`：36 个 `highRiskDays`（丁干日）、3 个 `tripleDays`、182 个 `broadDays`、6 段 `monthlyHitSegments`。
 - `07-forecast/data/solar_terms_2027.json`：2027 年 12 节（`name/datetime/date/time/entersMonthPillar`）。
 - `07-forecast/data/bazi_monthly_2027.json`：2027 年 12 个八字流月（`startTerm/startDate/endDate/ganzhi/tenGodOfStem/branchTenGod/relationToNatal`）。
-- `07-forecast/appendix_data.json`：2026-12-15 至 2027-01-10 的**逐日流日**（流日命宫、流日忌）与 2026-12 至 2028-01 的流月切换点（iztro 2.5.8 + lunar_python 1.5.0，forecast-writer 生成，2026-12-21）。
+- `07-forecast/appendix_data.json`：2026-12-15 至 2027-01-10 的**逐日流日**（流日命宫、流日忌）与 2026-12 至 2028-01 的流月切换点（iztro 2.5.8 + lunar_python 1.4.9，forecast-writer 生成，2026-12-21）。
 - 附录 B：2027–2036 每年正月初一对应公历日期（紫微换流年，已用 lunar_python 逐个核对：2027-02-06、2028-01-26、2029-02-13、2030-02-03、2031-01-23、2032-02-11、2033-01-31、2034-02-19、2035-02-08、2036-01-28—与 §3a 表一致）；每年 12 节完整时刻（lunar_python，北京时间）见下。
 
 **附录 B 表：2027–2036 十二「节」时刻（北京时间 UTC+8，格式 月-日 时:分）**
@@ -271,7 +271,7 @@ sources:
 | 2035 | 01-05 20:55 | 02-04 08:31 | 03-06 02:21 | 04-05 06:53 | 05-05 23:54 | 06-06 03:50 | 07-07 14:01 | 08-07 23:54 | 09-08 03:02 | 10-08 18:57 | 11-07 22:23 | 12-07 15:25 |
 | 2036 | 01-06 02:43 | 02-04 14:19 | 03-05 08:11 | 04-04 12:46 | 05-05 05:49 | 06-05 09:47 | 07-06 19:57 | 08-07 05:48 | 09-07 08:55 | 10-08 00:49 | 11-07 04:14 | 12-06 21:16 |
 
-（来源：lunar_python 1.5.0，forecast-writer 2026-12-21 生成；与 predictor 的 `data/solar_terms_2027.json` 2027 行一致。**未写入 `tables/`**——`build_tables.py` 不生成此表。）
+（来源：lunar_python 1.4.9，forecast-writer 2026-12-21 生成；与 predictor 的 `data/solar_terms_2027.json` 2027 行一致。**未写入 `tables/`**——`build_tables.py` 不生成此表。）
 
 ## 参见
 
