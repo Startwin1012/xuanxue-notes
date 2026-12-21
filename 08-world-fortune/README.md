@@ -112,5 +112,5 @@ sources:
 
 - `../02-ziwei/README.md` — 紫微斗数命盘结构
 - `../07-forecast/README.md` — 个人百年推算（2027–2126），他人执笔
-- `../06-human-xuanxue/README.md` — 人间玄学（相关章节）
+- `../06-human-xuanxue/README.md` — 人类玄学（相关章节）
 - `../03-cross-method/README.md` — 证据分级与口径
