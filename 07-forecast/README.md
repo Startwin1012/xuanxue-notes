@@ -25,6 +25,7 @@ sources:
 
 | 你想知道 | 看哪里 |
 |---|---|
+| **点开就能看（可视化）** | **`forecast_dashboard.html`** — 单文件离线看板：逐日日历（2026-12-21 ~ 2027-12-31，点天看流日 / 流月 / 黄历）、36 高危流日、2027 逐月、2027–2035 逐年、大限×大运双轨、百年条带、规避清单（`build_dashboard.py` 生成） |
 | 我这个人命盘的结构是什么 | `01-bazi/README.md`（四柱 己卯 甲戌 丁酉 丙午）、`02-ziwei/README.md`（命宫辰 天机天梁科 文昌 铃星） |
 | 未来 1–12 个月怎么安排 | **§四 2027 逐月表** + `key-dates.md`（关键月、36 个高危流日、2027–2036 提前标记日期） |
 | 遇到「忌 / 高危」怎么做 | `avoidance-playbook.md`（8 类可执行清单：出行、文书、人际、财务、健康、婚恋、职场、操作手册） |
@@ -483,6 +484,7 @@ python3 07-forecast/build_tables.py --write
 | `huangli_2027.json`（365 天宜忌） | predictor（lunar_python 通书） | `key-dates.md` §四（`tables/huangli-2027.md`、`tables/huangli-days-2027.md`） |
 
 **脚本**：`07-forecast/build_tables.py` — 读 `data/*.json`，写 `tables/*.md`；不依赖第三方库（八字月柱列若环境里没有 lunar_python，会退回脚本内置的 2027 节气换月表 `FALLBACK_2027`）。
+**看板**：`07-forecast/build_dashboard.py` — 读 `data/*.json` + `appendix_data.json`，写单文件 `forecast_dashboard.html`（153 KB；内联 CSS/JS，离线可开，无外部依赖）。只读数据，不改 `data/`。重跑：`python3 07-forecast/build_dashboard.py`（2026-12-15 ~ 2027-01-10 的黄历宜忌要 `lunar_python 1.4.9` 才有；环境没有时可 `--huangli-tmp <json>` 传入，缺了只是那段面板少「黄历 · 宜 / 忌」两行，其余照常；`--check` 只查数据文件是否齐）。
 **另**：`07-forecast/appendix_data.json`（iztro 2.5.8 + lunar_python 1.4.9；`window_daily` / `ziwei_monthly_2026_2028` 的命宫字段 2026-12-21 由 lead 按 `astrolabe.palaces[index]` 订正）= 2026-12-15 ~ 2027-01-10 的逐日流日（流日命宫落本命宫 / 流日忌星→落宫 + 流日星）+ 2026-12 ~ 2028-01 的流月切换点；用于 `05-archive/2026-12-21-起点与剩余窗口.md` 与 key-dates 的表外补充。
 **表格目录 `07-forecast/tables/`**：`yearly-100.md`（102 行）、`yearly-2027-2035.md`（11 行）、`yearly-2036-2126.md`（93 行）、`decadal.md`（12 行）、`decadal-vs-dayun.md`（22 行）、`monthly-2027.md`（14 行）、`bazi-monthly-2027.md`（14 行）、`key-days-2027.md`（38 行）、`huangli-2027.md`（17 行）、`huangli-days-2027.md`（369 行）。
 
@@ -518,6 +520,7 @@ python3 07-forecast/build_tables.py --write
 - `08-world-fortune/README.md` — 世界百年推算（三元九运等，文化文本视角；**与个人推演互不引用**）
 - `05-archive/2026-12-window.md` — 2026-11-26 车剐蹭复盘（本页「双忌落仆役」的实例；含 2026-12-21 订正）
 - `05-archive/2026-12-21-起点与剩余窗口.md` — **起点日** 2026-12-21 到年底的剩余 10 天窗口
+- `07-forecast/forecast_dashboard.html` — **可视化看板**（单文件离线；逐日日历 + 高危流日 + 逐月 + 逐年 + 百年条带 + 规避清单）
 - `07-forecast/avoidance-playbook.md` — 8 类可执行规避清单
 - `07-forecast/key-dates.md` — 关键月 / 36 个高危流日 / 2027–2036 日期 / 黄历 12 类吉日
 - `07-forecast/tables/` — 全部自动生成的表（`build_tables.py --write`）
